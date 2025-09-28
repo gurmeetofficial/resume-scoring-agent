@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+myenv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Byte-compiled / optimized / DLL files
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# ADK artifacts
+sessions/
+artifacts/
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Misc
+.env
+*.env.local
+src/resume_matcher_agent/.env
